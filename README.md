@@ -28,9 +28,12 @@ only what works. Run it again any time; Enter keeps what is already saved.
 ### 1. Canteen login
 
 The username and password for the canteen site's own login form. It is **not your CAS
-login**. If you don't know the password, log in through CAS on the site and check your
-profile, or ask KaM (contact on the site). **Choose a new password of your own**: whoever
-knows it can order and cancel for you.
+login**, and the site never shows you the password. If you don't know it, ask KaM to tell you
+or reset it (contact on the site).
+
+Then **change it to one of your own**: log in on the site, open your profile and change the
+password there. You need the old one. Whoever knows your password can order and cancel for
+you, so do this before you use the bot.
 
 ### 2. Language model
 
