@@ -1,0 +1,11 @@
+# Optional: real rankings, best to worst, teach the picker much better than words.
+# basis "order": what you would really order, price included.
+# basis "taste": ranked while ignoring price.
+#
+# [[rankings]]
+# label = "2026-12-01"
+# basis = "order"
+# dishes = [
+#   { name = "Kuřecí plátek na pórku a smetaně, dušená rýže", price = 100 },
+#   { name = "Fettuccine s bazalkovou omáčkou", price = 101 },
+# ]

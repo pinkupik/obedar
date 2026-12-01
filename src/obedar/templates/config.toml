@@ -1,0 +1,48 @@
+[site]
+base_url = "https://kam-septim-fe.is.cuni.cz"
+api_path = "/webcarecanteenapiweb"
+request_timeout_s = 30
+
+# Paths are relative to this file unless they start with / or ~.
+
+[login]
+login_file = "septim-login"
+# Exists after a rejected login. "obedar login" removes it once the login works.
+blocked_file = "~/.local/state/obedar/login-blocked"
+
+[llm]
+# Any OpenAI-compatible API. The default is Ollama on this computer.
+base_url = "http://localhost:11434/v1"
+key_file = "llm-key"
+model = "gemma4:e4b"
+# A small model without a graphics card can take minutes.
+timeout_s = 600
+# The service limits request rates; wait and try again when it says so.
+max_attempts = 5
+retry_wait_s = 20
+
+[taste]
+preferences_file = "preferences.md"
+rankings_file = "rankings.toml"
+# Corrections made in Discord are remembered here.
+corrections_file = "~/.local/state/obedar/corrections.json"
+# Dishes whose name contains one of these are never offered.
+banned_words = []
+
+[ordering]
+# Never order a dish dearer than this (Kč).
+max_price = 125
+# false: only propose in Discord. true: order the best pick by itself.
+auto_order = false
+# How many days ahead to look for a published menu.
+horizon_days = 10
+
+[discord]
+token_file = "discord-bot-token"
+# Numbers from Discord (Developer Mode > Copy ID). Only the owner's clicks count.
+owner_id = 0
+channel_id = 0
+picks_file = "~/.local/state/obedar/picks.json"
+check_interval_hours = 6
+
+# Which canteen to eat at on which weekday.
